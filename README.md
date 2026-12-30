@@ -10,7 +10,7 @@
 >
 > **Date:** December 30, 2026
 >
-> **Model Checkpoint (`best_restormer.pt`, 99.8 MB):** `<PASTE_PUBLIC_GOOGLE_DRIVE_OR_HUGGINGFACE_LINK_HERE>`
+> **Model Checkpoint (`best_restormer.pt`, 99.8 MiB):** [Hugging Face — `Sahil-ChillGuy007/pixel-play-restormer`](https://huggingface.co/Sahil-ChillGuy007/pixel-play-restormer)
 
 ---
 
