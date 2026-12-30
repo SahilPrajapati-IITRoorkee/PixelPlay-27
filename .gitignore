@@ -1,0 +1,22 @@
+# Data & outputs (never commit large binaries)
+train/
+test/
+dataset_PixelPlay27/
+*.csv
+!logs/*.csv
+*.pt
+*.pth
+*.zip
+*.tar.gz
+weights/
+checkpoints/
+outputs/
+
+# Python / OS / IDE
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
